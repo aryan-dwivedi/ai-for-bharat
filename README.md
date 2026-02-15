@@ -225,53 +225,6 @@ ai_bharat/
 └── README.md
 ```
 
----
-
-## Getting Started
-
-> Project is in the planning phase. Implementation instructions will be added as development begins.
-
-### Prerequisites
-
-- Python 3.11+
-- Node.js 18+
-- PostgreSQL 15+
-- Redis 7+
-- Docker & Docker Compose
-
-### Development Setup
-
-```bash
-# Clone the repository
-git clone <repository-url>
-cd ai_bharat
-
-# Backend setup (coming soon)
-cd backend
-python -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-
-# Frontend setup (coming soon)
-cd frontend
-npm install
-npm run dev
-```
-
----
-
-## Contributing
-
-This project is in early development. Contribution guidelines will be published once the codebase is established.
-
----
-
-## License
-
-Proprietary. All rights reserved.
-
----
-
 **Author:** Aryan  
 **Date:** February 15, 2026  
 **Version:** 1.0
