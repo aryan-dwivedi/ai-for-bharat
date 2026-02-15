@@ -219,13 +219,9 @@ Omni-Agent operates across marketplaces simultaneously with cross-platform intel
 
 ```
 ai_bharat/
-├── _bmad-output/
-│   └── planning-artifacts/
-│       ├── prd.md                # Product Requirements Document
-│       ├── design.md             # System Design Document
-│       ├── requirements.md       # Engineering Requirements Reference
-│       └── prd-validation-report.md
-├── _bmad/                        # BMAD workflow tooling
+├── prd.md                # Product Requirements Document
+├── design.md             # System Design Document
+├── requirements.md       # Engineering Requirements Reference
 └── README.md
 ```
 
