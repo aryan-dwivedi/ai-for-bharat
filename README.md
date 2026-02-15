@@ -190,19 +190,6 @@ Omni-Agent operates across marketplaces simultaneously with cross-platform intel
 
 ---
 
-## Key Performance Targets
-
-| Metric | Target |
-|---|---|
-| AI listing generation (P95) | < 15 seconds |
-| Dashboard page load (P95) | < 2 seconds |
-| Inventory sync propagation | < 60 seconds |
-| System uptime (business hours) | 99.9% |
-| Concurrent active sessions | 10,000 |
-| Total active SKUs supported | 1,000,000 |
-
----
-
 ## Security & Compliance
 
 - **Data Encryption:** AES-256 at rest, TLS 1.2+ in transit
